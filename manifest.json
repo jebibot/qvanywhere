@@ -28,8 +28,14 @@
   },
   "background": {
     "scripts": [
+      "sites.js",
       "background.js"
     ],
     "service_worker": "background.js"
+  },
+  "externally_connectable": {
+    "matches": [
+      "https://*/*"
+    ]
   }
 }

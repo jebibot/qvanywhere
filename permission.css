@@ -11,6 +11,7 @@ body {
 p {
   text-align: center;
   margin: 0;
+  word-break: keep-all;
 }
 
 ul {
@@ -41,7 +42,7 @@ button:hover {
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 100vh;
+  min-height: 100vh;
 }
 
 .box {
@@ -50,4 +51,30 @@ button:hover {
   padding: 2rem;
   border-radius: 0.5rem;
   background-color: white;
+}
+
+button.secondary {
+  color: #18181b;
+  background-color: #e4e4e7;
+}
+
+button.secondary:hover {
+  background-color: #e4e4e7e6;
+}
+
+.buttons {
+  display: flex;
+  gap: 0.5rem;
+  margin: 1.5rem 0 1rem;
+}
+
+.note {
+  font-size: 0.75rem;
+  color: #71717a;
+}
+
+#site {
+  margin: 1rem 0;
+  font-weight: bold;
+  word-break: break-all;
 }
